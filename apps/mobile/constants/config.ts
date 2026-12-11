@@ -1,4 +1,4 @@
-const DEFAULT_REMOTE_API_URL = "https://diponeocare-backend.fly.dev";
+const DEFAULT_REMOTE_API_URL = "https://c545-182-255-4-167.ngrok-free.app";
 
 const DEV_IP = process.env.EXPO_PUBLIC_DEV_IP?.trim() || "";
 

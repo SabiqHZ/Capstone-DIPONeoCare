@@ -212,6 +212,9 @@ export function BabyProvider({ children }: { children: React.ReactNode }) {
 
     socketInstance = io(CONFIG.SOCKET_URL, {
       auth: { token },
+      extraHeaders: {
+        'ngrok-skip-browser-warning': 'true',
+      },
       transports: ["polling", "websocket"],
       upgrade: true,
       reconnection: true,

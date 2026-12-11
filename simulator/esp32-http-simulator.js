@@ -6,7 +6,7 @@ const readline = require("readline");
 
 const BACKEND_URL = (
   process.env.BACKEND_URL ||
-  "https://capstone-diponeocare-production.up.railway.app/"
+  "https://c545-182-255-4-167.ngrok-free.app"
 ).replace(/\/$/, "");
 const MAC_ADDRESS = process.env.MAC_ADDRESS || "AA:BB:CC:DD:EE:FF";
 const DEVICE_NAME = process.env.DEVICE_NAME || "Simulator Bed A-01";

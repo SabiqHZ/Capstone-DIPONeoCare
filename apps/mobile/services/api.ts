@@ -5,7 +5,10 @@ import { authStorage, useAuthStore } from '../stores/auth.store';
 const api = axios.create({
   baseURL: `${CONFIG.API_URL}/api`,
   timeout: 10000,
-  headers: { 'Content-Type': 'application/json' },
+  headers: {
+    'Content-Type': 'application/json',
+    'ngrok-skip-browser-warning': 'true',
+  },
 });
 
 api.interceptors.request.use(async (config) => {
